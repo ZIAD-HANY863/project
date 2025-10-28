@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ذكاء طلابي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🧠 ذكاء طلابي</h1>
+    <p>نظم وقتك بذكاء وابدأ يومك بطاقة إيجابية 💪</p>
+  </header>
+
+  <main id="main">
+    <!-- شاشة البداية -->
+    <section id="start-screen" class="active">
+      <h2>أهلاً بيك 👋</h2>
+      <input type="text" id="userName" placeholder="اكتب اسمك هنا">
+      <button id="startBtn">ابدأ الآن</button>
+    </section>
+
+    <!-- شاشة المواد -->
+    <section id="subjects-screen">
+      <h2>📚 أضف المواد الدراسية</h2>
+      <div class="input-box">
+        <input type="text" id="subjectName" placeholder="اسم المادة">
+        <input type="number" id="studyHours" placeholder="عدد الساعات">
+        <button id="addSubjectBtn">إضافة</button>
+      </div>
+
+      <ul id="subjectList"></ul>
+      <div class="btn-group">
+        <button id="generateSchedule">إنشاء جدول المذاكرة</button>
+        <button id="resetBtn" class="danger">إعادة تعيين</button>
+      </div>
+    </section>
+
+    <!-- شاشة الجدول -->
+    <section id="schedule-screen">
+      <h2>⏰ جدول المذاكرة الذكي</h2>
+      <div id="scheduleList"></div>
+      <p id="motivation"></p>
+      <button id="backBtn">رجوع</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 ذكاء طلابي - تصميم وتنفيذ الطالب</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+  direction: rtl;
+  font-family: "Cairo", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #e3fdfd, #e8f8f2);
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background: linear-gradient(135deg, #2ecc71, #56ccf2);
+  color: white;
+  padding: 20px 10px;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  margin-bottom: 5px;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+section {
+  display: none;
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  padding: 25px;
+}
+
+.active {
+  display: block;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+input {
+  margin: 5px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 180px;
+}
+
+button {
+  background-color: #2ecc71;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 8px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #27ae60;
+  transform: scale(1.05);
+}
+
+button.danger {
+  background-color: #e74c3c;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+li {
+  background: #ecf9f2;
+  margin: 5px auto;
+  padding: 10px;
+  width: 90%;
+  border-radius: 8px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete-btn {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#scheduleList div {
+  background: #d4efdf;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 10px;
+  width: 90%;
+  text-align: center;
+  font-weight: bold;
+}
+
+#motivation {
+  margin-top: 15px;
+  color: #2e86c1;
+  font-weight: bold;
+}
+
+footer {
+  background: linear-gradient(135deg, #56ccf2, #2ecc71);
+  color: white;
+  padding: 12px;
+  text-align: center;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  box-shadow: 0 -3px 10px rgba(0,0,0,0.1);
+}
